@@ -1,4 +1,4 @@
-# VIctory on NVIDIA
+# VIctory on NVIDIA as an gui launcher
 <img width="1868" height="641" alt="Screenshot 2026-11-28 123508" src="https://github.com/user-attachments/assets/24f5e002-1f75-4681-be04-80979203ae26" />
 
 
